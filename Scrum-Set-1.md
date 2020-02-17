@@ -29,16 +29,15 @@ Scrum project is developed in a series of “sprint”. It is a repeatable and r
 methodology during which work is accomplished and kept ready for review.
 
 ### Question 6) Explain what the ideal duration is for Sprint, and how it affects the workflow?
-Sprint in Scrum usually lasts for 30 days or two weeks. The two-week sprint is preferred for various
-reason, first it makes easier for the team to estimate, plan and complete the work in two weeks.
+Sprint in Scrum usually lasts for 30 days or two weeks. The two-week sprint is preferred for various reason, first, it makes easier for the team to estimate, plan and complete the work in two weeks.
 Secondly, it gives enough time to the product owner to change the priorities more often and allows
 the team to adapt quickly to the market pressures.
 
 ### Question 7) Explain what is a product backlog in Scrum?
-Before the scrum sprint initiates, product owner review the list of all new features, change requests,
-enhancements and bug reports and determines which ones are of high priorities. If the project is new
-it includes new features that the new system must provide, this list of item is referred as Product
-Backlog. The items that are kept on sprint are referred as Sprint Backlog.
+Before the scrum sprint initiates, the product owner reviews the list of all new features, change requests,
+enhancements and bug reports and determines which ones are of high priority. If the project is new
+it includes new features that the new system must provide, this list of item is referred to as Product
+Backlog. The items that are kept on sprint are referred to as Sprint Backlog.
 
 ### Question 8) During Scrum meeting what all things are done?
 During scrum meeting
