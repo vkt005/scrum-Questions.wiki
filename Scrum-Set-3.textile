@@ -1,0 +1,262 @@
+**QUESTION: 1**
+What is the maximum amount of time that the team should spend in the daily scrum?
+
+A. As long as it takes
+B. 1 hour
+C. 45 minutes
+D. 15 minutes
+E. 15 minutes, proportional y less for shorter Sprints
+
+_**Answer(s): D**_
+**QUESTION: 2**
+Please select which statement is the most accurate:
+
+A. Agile Development is an implementation of Scrum
+B. Scrum is an implementation of Agile Development
+C. Agile Development and Scrum are synonyms for the same methodology
+D. Agile Development and Scrum are contrasting methodologies
+
+_**Answer(s): B**_
+**QUESTION: 3**
+Which of the following is not a Product Owner responsibility?
+
+A. Running the daily scrum meeting;
+B. Running the daily scrum meeting
+C. Gathering requirements for Product Backlog items
+D. Inspecting work at Sprint Review
+
+_**Answer(s): A**_
+QUESTION: 4
+How should items in the Product Backlog be ordered?
+
+* A. Alphabetical y first and then by list order in the Product Backlog
+* B. Grouped by business features first and then chronologically by date of original business request
+* C. Prioritized by business importance first. The items that result in the biggest ROI must be prioritized first;
+* D. Chronologically by date of original business request first and then by list order in the Product Backlog
+
+_**Answer(s): C**_
+
+**QUESTION: 5**
+Which of the following is a role in the Scrum framework?
+* A. Database Admin
+* B. Development Team
+* C. QA Tester
+* D. Senior Developer
+
+_**Answer(s): B**_
+QUESTION: 6
+The Scrum Framework encompasses rules or guidelines for documentation?
+
+* A. True
+* B. False
+
+_**Answer(s): B**_
+**QUESTION: 7**
+The individual, detailed pieces of work that are needed to convert a product backlog item into a
+working software component or solution are called:
+
+* A. User Stories
+* B. Use cases
+* C. Line items
+* D. Tasks
+
+_**Answer(s): D**_
+_**QUESTION: 8**_
+Why does Scrum prevent Product Owners from changing Product Backlog items that are being
+worked on during the Sprint?
+
+* A. The development team cannot meet their Sprint commitment to complete work if
+* requirements are changing
+* B. A Sprint cycle is not enough time for senior management review and approve changes
+* C. This forces Product Owners to focus on what is real y important for the team to develop.
+* D. The development team must be able to limit the Product Owner authority
+
+_**Answer(s): C**_
+_**QUESTION: 9**_
+Which of the following is not a Scrum artifact?
+
+* A. User Stories
+* B. Sprint Backlog
+* C. Product Backlog
+* D. Incremento de Software
+
+_**Answer(s): A**_
+
+**QUESTION: 10**
+You are the new Scrum Master at a company currently doing RUP in three month iterations.
+Your current task in switching from RUP to Scrum is to define how long the Sprint cycle should
+be. In what units of time should you define the sprint cycle?
+
+* A. A fixed amount of months
+* B. A fixed amount of weeks, excluding holidays
+* C. A fixed amount of days
+* D. A fixed amount of hours
+
+_**Answer(s): C**_
+**QUESTION: 11**
+Which of the following statements best explains what the term Sprint means in Scrum?
+
+* A. A sprint is a specific amount of days for a team to test and resolve any issues prior to product release or shipment
+* B. A sprint is a specific amount of days for a team to work at a sustainable pace to finish select work.
+* C. A sprint is an agreed upon period of time for team members to select individual items from the product backlog to work on.
+* D. A sprint is a specific amount of days for a team to work as many hours as needed to finish
+* assigned work
+
+_**Answer(s): B**_
+_**QUESTION: 12**_
+_____________ can change the priority of items in the _________ backlog at any time.
+
+* A. The Team; Product
+* B. The Product Owner(s); Sprint
+* C. The Product Owner(s); Product
+* D. The Scrum Master; Sprint
+
+_**Answer(s): C**_
+_**QUESTION: 13**_
+Which of the following is not a Scrum cycle activity?
+
+* A. Sprint retrospective
+* B. Daily scrum
+* C. Weekly inspection
+* D. Sprint planning
+
+**Answer(s): C**
+_**QUESTION: 10**_
+You are the new Scrum Master at a company currently doing RUP in three month iterations.
+Your current task in switching from RUP to Scrum is to define how long the Sprint cycle should
+be. In what units of time should you define the sprint cycle?
+
+* A. A fixed amount of months
+* B. A fixed amount of weeks, excluding holidays
+* C. A fixed amount of days
+* D. A fixed amount of hours
+
+_**Answer(s): C**_
+
+**QUESTION: 11**
+Which of the following statements best describes Product Backlog items?
+
+* A. Undefined or poorly defined Product Backlog items should be placed on the Product Backlog
+* with a low priority
+* B. Al Product Backlog items are the result of a(n) analysis, requirements and/or design
+* phase(s).
+* C. Undefined or poorly defined Product Backlog items should be kept out from the Product
+* Backlog until sufficient detail is known.
+* D. Every Product Backlog item, whether low priority or high priority, should possess sufficient
+* detail for the Team to complete in a Sprint.
+
+_**Answer(s): C**_
+**QUESTION: 12**
+________________ constitute the Sprint Backlog and are often estimated in hours?
+
+* A. User Stories
+* B. Use Cases
+* C. Features
+* D. Tasks
+
+_**Answer(s): D**_
+
+**QUESTION: 13**
+Under what circumstances should separate Product Backlogs be maintained?
+
+* A. There are several Product Owners for one product. Each Product Owner should have their own Product Backlog_
+* B. There are multiple teams working on independent products. Each unique combination of team and product should have an independent Product Backlog_
+* C. There are multiple product features being developed by the same team._
+* D. There are multiple teams working on the components of the same product. Each team should_
+an indep_endent Product Backlog
+
+_**Answer(s): B**_
+
+**QUESTION: 14**
+Who determines whether the development team has been assigned enough work in a Sprint?
+
+* A. The Development Team
+* B. The Product Owner
+* C. The Product Owner and the Scrum Master
+* D. The Scrum Master
+
+_Answer(s): A_
+
+**QUESTION: 15**
+Which of the following is not a Product Owner responsibility?
+
+* A. Maintaining the Product Backlog with current information
+* B. Working with stakeholders to determine and detail product features
+* C. Assigning tasks to team members
+* D. Prioritizing the Product Backlog
+
+_**Answer(s): C**_
+**QUESTION: 16**
+Which of the following activities do not occur at the end of the Sprint?
+
+* A. Software development
+* B. Release deployment
+* C. Sprint review meeting
+* D. Quality assurance testing
+
+_**Answer(s): A, D**_
+**QUESTION: 17**
+What does the Scrum Development Team attempt to develop every Sprint?
+
+* A. A product that is ready for customer delivery
+* B. A completed Sprint Backlog
+* C. A product that is ready for QA and/or QC testing
+* D. A product increment that is potentially-ready for customer delivery
+
+_**Answer(s): D**_
+**QUESTION: 18**
+A _____________________ is created during the first half of the Sprint planning meeting and a
+_________________ is created during the second half of the Sprint planning meeting?
+
+* A. Sprint Backlog, col ection of tasks
+* B. Product Backlog, collection of tasks
+* C. Sprint Goal, Sprint Backlog
+* D. Product Backlog, Sprint Backlog
+
+_**Answer(s): A**_
+**QUESTION: 19**
+The Sprint planning meeting is comprised of how many sections?
+
+* A. 4
+* B. 3
+* C. 2
+* D. 1
+_**Answer(s): C**_
+
+**QUESTION: 20**
+What is the maximum duration of each Sprint planning meeting section?
+
+* A. 1 hour
+* B. 30 minutes
+* C. 4 hours
+* D. 2 hours
+* E. 15 minutes
+
+Answer(s): C
+**QUESTION: 21**
+From the activities given, which is the latest step in sequence of the Scrum framework?
+
+* A. Daily scrum
+* B. Sprint retrospective
+* C. Sprint review
+* D. Sprint planning
+
+Answer(s): B
+**QUESTION: 22**
+Which of the following is not a Scrum Master responsibility?
+
+* A. Establish priorities together with product owner for Product Backlog items
+* B. Preventing Senior Management from shifting team priorities
+* C. Empowering the team
+* D. Socializing scrum throughout the organization
+
+_**Answer(s): B**_
+**QUESTION: 23**
+Which of the following is reflected in a Sprint Burndown Chart?
+
+* A. Team Members Name
+* B. Number of Product Backlog Items Completed
+* C. Number of Tasks Remaining
+* D. Work Hours Remaining
+
+_**Answer(s): D**_
