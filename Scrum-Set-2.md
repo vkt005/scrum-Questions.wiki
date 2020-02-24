@@ -47,7 +47,7 @@ How should the development team handle the remaining three tasks?
 
 **Answer** A - The development team should negotiate with the Product Owner on the definition of "done".
 
-**Question 5:**
+**Question 6:**
 Which three activities will a Product Owner likely engage in during a Sprint? (Choose 3)
 A. Prioritize the Development Team's activities.
 B. Provide feedback
@@ -57,3 +57,33 @@ E. Run the daily Scrum
 F. Update the Sprint burndown chart
 
 **Answer** A - B,C,D
+
+**Question 7:**
+The Sprint Goal is selected before the Sprint Backlog is created.
+A. True
+B. False
+**Answer** A - True
+
+**Question 8:**
+Which three questions are answered by all Development Team members at the Daily Scrum? (Choose three)
+* A. What work am I going to do today?
+* B. Why were you late?
+* C. What impediments are in the way of my accomplishing my work?
+* D. What work did I do yesterday?
+* E. How is the Sprint proceeding?
+**Answer** A,C,D
+
+**Question 9:** More than one Scrum Team is working on a single project or release. How should the Product Backlog be arranged?
+* A. All Scrum Teams work from a common Product Backlog and integrate their work every sprint
+* B. Scrum Teams should have their separate Product Backlogs
+* C. Only one Scrum Team should work on Scrum project
+* D. A separate Product Backlog is constructed for each Scrum Team. All of the increments are integrated at the end in an integration Sprint
+
+**Answer** A All Scrum Teams work from a common Product Backlog and integrate their work every sprint.
+
+**Question 10:**  Which of the following is not reflected in a Sprint Burndown Chart?
+A. Day of Sprint
+B. Total Days in Sprint
+C. Number of Tasks Remaining
+D. Work Hours Remaining
+**Answer** B. Total Days in Sprint
