@@ -87,3 +87,12 @@ B. Total Days in Sprint
 C. Number of Tasks Remaining
 D. Work Hours Remaining
 **Answer** B. Total Days in Sprint
+
+**Question 11:**
+When many Scrum Teams are working on a project, what best describes the definition of "done"?
+A. Each Team uses its own but must make it clear to all other Teams
+B. Each Team defines and uses its own
+C. All teams must use the same definition
+D. It depends
+
+**Answer** C. All teams must use the same definition
