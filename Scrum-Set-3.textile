@@ -260,3 +260,20 @@ Which of the following is reflected in a Sprint Burndown Chart?
 * D. Work Hours Remaining
 
 _**Answer(s): D**_
+**QUESTION: 24**
+Which of the following is not a Scrum Master responsibility?
+* A. Establish priorities together with product owner for Product Backlog items
+* B. Socializing scrum throughout the organization
+* C. Empowering the team
+* D. Preventing Senior Management from shifting team priorities
+
+_**Answer(s): D**_ Preventing Senior Management from shifting team priorities
+
+**QUESTION: 25**
+The individual, detailed pieces of work that are needed to convert a product backlog item into a working software component or solution are called:
+A. Use cases
+B. Tasks
+C. User Stories
+D. Line items
+
+_**Answer(s): B.**_ Tasks
